@@ -1,0 +1,31 @@
+# Ignorar ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# Cache e temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.bak
+
+# Bancos de dados locais
+*.db
+*.sqlite3
+
+# Configurações locais
+.env
+*.env
+
+# IDEs e ferramentas
+.vscode/
+.idea/
+
+# Build / dist
+build/
+dist/
+*.egg-info/
