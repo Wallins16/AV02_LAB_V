@@ -1,0 +1,31 @@
+# Ignorar ambiente virtual
+.venv/
+venv/
+ENV/
+env/
+
+# Cache e arquivos temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.bak
+
+# Bancos locais (SQLite)
+*.db
+*.sqlite3
+
+# Configurações e variáveis de ambiente
+.env
+*.env
+
+# Arquivos do VSCode e IDEs
+.vscode/
+.idea/
+
+# Pastas de build e distribuição
+build/
+dist/
+*.egg-info/
